@@ -47,6 +47,6 @@
     "singleQuote": true
   },
   "allowScripts": {
-    "@confluentinc/kafka-javascript@1.10.0": true
+    "@confluentinc/kafka-javascript@1.11.1": true
   }
 }
